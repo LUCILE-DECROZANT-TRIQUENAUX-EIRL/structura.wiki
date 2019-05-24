@@ -1,6 +1,6 @@
 # Bienvenue sur le wiki du projet Huttington Avenir !
 
-Ce wiki comporte 3 parties : 
+Ce wiki comporte 3 parties *(cliquez sur un titre pour accéder à la documentation y correspondant)* : 
 
 ## [A) Utilisation](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/huntington-avenir-bdd/wiki/Utilisation)
 
@@ -13,5 +13,3 @@ Ce wiki comporte 3 parties :
 ## [C) Contribution](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/huntington-avenir-bdd/wiki/Contribution)
 
 À destination des personnes qui souhaitent contribuer au code. 
-
-*Cliquez sur un titre pour accéder à la documentation y correspondant*
