@@ -13,3 +13,5 @@ Ce wiki comporte 3 parties :
 ## [C) Contribution](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/huntington-avenir-bdd/wiki/Contribution)
 
 À destination des personnes qui souhaitent contribuer au code. 
+
+*Cliquez sur un titre pour accéder à la documentation y correspondant*
