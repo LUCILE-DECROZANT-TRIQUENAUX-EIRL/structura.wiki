@@ -33,18 +33,21 @@ Merci de respecter le Code of Conduct pour chaque contribution.
 
 ## Lancer le projet
 
-Afin d'obtenir la structure de la base de données et des utilisateurices basiques:
+Afin d'obtenir la structure de la base de données et des utilisateurices basiques :
 
-`composer install` (port MySQL : 3306)    
+- Se placer à la racine du projet puis exécuter les commandes suivantes
 
-`bin/console doctrine:database:create`  
+- `composer install` (port MySQL : 3306)    
 
-`bin/console doctrine:migration:migrate`  
+- `bin/console doctrine:database:create`  
 
-`php bin/console server:run` 
-Pour utiliser l'application, se connecter avec le compte `admin` avec le mot de passe `a` pour se connecter à l'application (tous les comptes affichés dans la liste ont le même mot de passe).
+- `bin/console doctrine:migration:migrate`  
 
-Si le paquet `phpunit` n'est pas installé, alors les tests peuvent être lancés avec `./vendor/bin/simple-phpunit`
+- `php bin/console server:run` 
+
+Pour utiliser l'application, se connecter avec le compte `admin` avec le mot de passe `a` (tous les comptes affichés dans la liste ont le même mot de passe).
+
+Si le paquet `phpunit` n'est pas installé à l'échelle du système, les tests doivent être lancés avec `./vendor/bin/simple-phpunit`
 
 
 ## Organisation et gestion du projet
@@ -57,7 +60,7 @@ Symfony utilise un modèle **MVCRF** : Modèle Vue Controller Repository Form
 - **src/AppBundle**
   - *Controller* : contrôleurs
   - *Entity* : modèles
-  - *Form* :formulaires
+  - *Form* : formulaires
   - *Repository* :  classes utilitaires qui permettent d'enregistrer des méthodes en lien direct avec la base de données
   - *Ressources* : views
 - **web** : ressources à envoyer (images, css, javascript)
