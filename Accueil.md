@@ -6,7 +6,7 @@ Ce wiki comporte 3 parties :
 
 À destination des administrateurices et gestionnaires de la base de données qui vont gérer les données des adhérent.es.
 
-## B - Installation
+## B - [Installation](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/huntington-avenir-bdd/wiki/Installation)
 
 À destination des administrateurices système qui vont installer l'application pour l'association.
 
