@@ -1,6 +1,6 @@
 # Utilisation
 
-Cette application permet à l'administrateurice de la base de données de gérer les adhérent·es d'une association. 
+Cette application permet à aux administrateurices de la base de données de gérer les adhérent·es d'une association. 
 La base de données permet actuellement de créer des utilisateurices, de leur donner des rôles prédéfinis, et d'exporter les données si besoin (format CSV ou PDF).
 
 ## Rôles
@@ -25,7 +25,7 @@ La base de données permet actuellement de créer des utilisateurices, de leur d
 L'application n'est utilisable qu'en se connectant avec un des comptes créés au préalable.
 La navigation dans l'application peut s'effectuer avec les différents boutons présents dans le corps de la page, avec la barre de menu ou avec le fil d'Ariane.
 
-### Liste des utilisateurices `/user`
+### Liste des utilisateurices
 
 On peut accéder à cette page à partir du menu déroulant *Administration* ou du fil d'Ariane.
 
@@ -39,12 +39,12 @@ Par défaut, les utilisateurices sont trié·es par numéro d'identifiant, en or
 En haut de la liste des utilisateurices se trouve une barre de recherche permettant de recherche un.e utilisateurice selon son nom. Au bout de cette barre, un bouton + permet d'ajouter un.e nouvel.le utilisateurice. Les 3 autres icônes permettent d'exporter les données, soit en les copiant dans le presse-papiers, soit au format CSV ou PDF.
 ![Barre de recherche avec 4 bouton à droite, le bouton d'ajout tout à droite en rose](https://hostpic.xyz/files/15586892011939893637.png)
 
-### Création d'utilisateurice `/user/new`
+### Création d'utilisateurice
 On peut accéder à cette page à partir du bouton + sur la liste des utilisateurices ou à partir du menu déroulant *Administration*. 
 
 Chaque utilisateurice créé·e doit avoir un nom unique, un rôle n'est pas nécessaire.
 L'id est renseigné automatiquement.
 
-### Édition `/user/id/edit`
+### Édition
 Cette page est accessible à partir de la page de profil et de la liste des utilisateurices.
 Il est possible de modifier le nom d'utilisateurice (pour un nom qui n'existe pas déjà), les rôles, et le mot de passe.
