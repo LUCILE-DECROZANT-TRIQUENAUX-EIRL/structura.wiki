@@ -1,1 +1,15 @@
-Welcome to the huntington-avenir-bdd wiki!
+# Bienvenue sur le wiki du projet Huttington Avenir !
+
+Ce wiki comporte 3 parties : 
+
+## A - [Utilisation](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/huntington-avenir-bdd/wiki/Utilisation)
+
+À destination des administrateurices et gestionnaires de la base de données qui vont gérer les données des adhérent.es.
+
+## B - [Installation](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/huntington-avenir-bdd/wiki/Installation)
+
+À destination des administrateurices système qui vont installer l'application pour l'association.
+
+## C - [Contribution](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/huntington-avenir-bdd/wiki/Contribution)
+
+À destination des personnes qui souhaitent contribuer au code. 
