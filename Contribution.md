@@ -1,1 +1,118 @@
-#Contribution
+# Contribution
+
+Ce guide de contribution va présenter en grande partie comment contribuer au code. 
+
+Pour reporter un problème ou une amélioration, vous pouvez ouvrir une issue en suivant les templates mis à disposition.
+
+## Prérequis
+
+### Librairies utilisées
+
+**Back** 
+
+- Symfony 3.4
+- PHPunit
+- Symfony Bridge
+- Doctrine Migrations 
+ 
+
+**Front**
+
+- Bootstrap 4
+- jQuery
+- DataTables
+
+### À installer
+
+- PHP en version 7.2 au minimum
+- Composer (gestionnaire de dépendance)
+- MySQL (avec un user créé)
+- Git
+
+## Lancer le projet
+
+Afin d'obtenir la structure de la base de données et des utilisateurices basiques:
+
+`composer install` (port MySQL : 3306)    
+
+`bin/console doctrine:database:create`  
+
+`bin/console doctrine:migration:migrate`  
+
+`php bin/console server:run` 
+Pour utiliser l'application, se connecter avec le compte `admin` avec le mot de passe `a` pour se connecter à l'application (tous les comptes affichés dans la liste ont le même mot de passe).
+
+Si le paquet `phpunit` n'est pas installé, alors les tests peuvent être lancés avec `./vendor/bin/simple-phpunit`
+
+
+## Organisation et gestion du projet
+
+
+### Organisation des fichiers
+
+Symfony utilise un modèle **MVCRF** : Modèle Vue Controller Repository Form
+
+- **src/AppBundle**
+  - *Controller* : contrôleurs
+  - *Entity* : modèles
+  - *Form* :formulaires
+  - *Repository* :  classes utilitaires qui permettent d'enregistrer des méthodes en lien direct avec la base de données
+  - *Ressources* : views
+- **web** : ressources à envoyer (images, css, javascript)
+- **tests** : fichiers de test
+
+### Workflow 
+Afin de respecter le workflow, merci d'utiliser le Kanban de l'onglet projet. Ce kanban présente différentes colonnes avec les issues et leur état d'avancement :
+
+- **À faire** : les issues à résoudre pour la version du logiciel en cours
+- **En cours** : les issues sur lesquelles on est en train de travailler
+- **En attente de validation** : une fois qu'une issue a été développée en local, elle passe dans en attente de validation par une autre personne qui reteste l'issue.
+  - *Si tout est bon* : la personne qui reteste clôt l'issue
+  - *Sinon* :
+  - Si c'est une fonctionnalité listée dans l'issue qui manque, un commentaire sera ajouté sur l'issue et déplacée dans À faire
+  - S'il y a des bugs, pour chacun des bugs, une issue sera ouverte pour chaque bug rencontré et clôture de l'issue qui décrit les fonctionnalités à rajouter.
+- **Terminé** : les fonctionnalités développées / bugs résolus et validés (les issues closes se mettent automatiquement dans cette colonne)
+
+
+## Conventions de code
+
+### Conventions de nommage
+
+De manière générale, les noms doivent être les plus clairs possibles (quitte à ce qu'ils soient longs) et en anglais.
+
+- **Fichiers php** (dans src/AppBundle/..) : le nom commence par une majuscule, chaque  nouveau mot commence par une majuscule.
+- **Fichiers twig** (dans src/AppBundle/Ressources) : le nom commence par une minuscule
+- **Variables et méthodes** : le nom commence par une minuscule, chaque nouveau mot commence par une majuscule.
+
+
+### Indentation 
+
+L'alignement des accolades ouvrantes et fermantes respecte le style Allman
+
+```
+fonction()
+{
+}
+```
+
+
+### Commentaires 
+
+Les commentaires, comme le nom des variables et des fichiers, seront en anglais, avec un espace après le caractère de commentaire et une majuscule pour commencer le commentaire.
+
+
+### Code
+
+Dans les contrôleurs, les routes configurées en mode annotation.
+
+
+###  Tests 
+
+**Tests fonctionnels**
+
+Chaque page crée doit être testée, ainsi que ses 
+interactions avec les autres pages. 
+
+**Tests unitaires**
+
+Les méthodes des modèles (Entity) doivent aussi être testées.
