@@ -4,6 +4,8 @@ Ce guide de contribution va présenter en grande partie comment contribuer au co
 
 Pour reporter un problème ou une amélioration, vous pouvez ouvrir une issue en suivant les templates mis à disposition.
 
+Merci de respecter le Code of Conduct pour chaque contribution.
+
 ## Prérequis
 
 ### Librairies utilisées
