@@ -1,4 +1,4 @@
-# Bienvenue sur le wiki du projet Huttington Avenir !
+# Bienvenue sur le wiki du projet Base de Données Huntington Avenir !
 
 Ce wiki comporte 3 parties *(cliquez sur un titre pour accéder à la documentation y correspondant)* : 
 
