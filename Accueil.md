@@ -2,7 +2,7 @@
 
 Ce wiki comporte 3 parties : 
 
-## A - Utilisation
+## A - [Utilisation](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/huntington-avenir-bdd/wiki/Utilisation)
 
 À destination des administrateurices et gestionnaires de la base de données qui vont gérer les données des adhérent.es.
 
