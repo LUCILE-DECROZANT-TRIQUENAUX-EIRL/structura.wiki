@@ -10,6 +10,6 @@ Ce wiki comporte 3 parties *(cliquez sur un titre pour accéder à la documentat
 
 À destination des administrateurices système qui vont installer l'application pour l'association.
 
-## [C) Contribution](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/huntington-avenir-bdd/wiki/C)-Contribution)
+## [C) Contribution](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/huntington-avenir-bdd/wiki/C\)-Contribution)
 
 À destination des personnes qui souhaitent contribuer au code. 
