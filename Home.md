@@ -1,6 +1,6 @@
 # Bienvenue sur le wiki du projet Base de Données Huntington Avenir !
 
-Ce wiki comporte 4 parties *(cliquez sur un titre pour accéder à la documentation y correspondant)* : 
+Ce wiki comporte 3 parties *(cliquez sur un titre pour accéder à la documentation y correspondant)* : 
 
 ## [A) Utilisation](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/huntington-avenir-bdd/wiki/A\)-Utilisation)
 
