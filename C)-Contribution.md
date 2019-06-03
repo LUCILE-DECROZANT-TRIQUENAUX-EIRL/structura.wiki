@@ -2,9 +2,9 @@
 
 Ce guide de contribution va présenter en grande partie comment contribuer au code. 
 
-Pour reporter un problème ou une amélioration, vous pouvez ouvrir une issue en suivant les templates mis à disposition.
+Pour reporter un problème ou une amélioration, vous pouvez ouvrir un ticket (issue) en suivant les templates mis à disposition.
 
-Merci de respecter le Code of Conduct pour chaque contribution.
+Merci de respecter le [Code de Conduite](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/huntington-avenir-bdd/wiki/D\)-Code-de-Conduite) pour chaque contribution.
 
 ## Prérequis
 
