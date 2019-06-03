@@ -4,7 +4,7 @@ Ce guide de contribution va présenter en grande partie comment contribuer au co
 
 Pour reporter un problème ou une amélioration, vous pouvez ouvrir un ticket (issue) en suivant les templates mis à disposition.
 
-Merci de respecter le [Code de Conduite](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/huntington-avenir-bdd/wiki/D\)-Code-de-Conduite) pour chaque contribution.
+Merci de respecter le [Code de Conduite](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/huntington-avenir-bdd/blob/master/CODE_OF_CONDUCT.md) pour chaque contribution.
 
 ## Prérequis
 
