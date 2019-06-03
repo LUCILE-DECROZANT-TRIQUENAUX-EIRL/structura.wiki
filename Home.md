@@ -13,7 +13,3 @@ Ce wiki comporte 4 parties *(cliquez sur un titre pour accéder à la documentat
 ## [C) Contribution](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/huntington-avenir-bdd/wiki/C\)-Contribution)
 
 À destination des personnes qui souhaitent contribuer au code. 
-
-## [D) Code de Conduite](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/huntington-avenir-bdd/wiki/D\)-Code-de-Conduite)
-
-Toute personne souhaitant contribuer au projet (ouverture de ticket, code...) doit lire ce code de conduite et s'y tenir.
