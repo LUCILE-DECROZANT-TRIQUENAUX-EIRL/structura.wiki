@@ -121,3 +121,25 @@ interactions avec les autres pages.
 **Tests unitaires**
 
 Les méthodes des modèles (Entity) doivent aussi être testées.
+
+### Git Hooks
+
+Les git hooks sont placés dans dans le dossier hooks à la racine du projet. Afin qu'ils soient utilisées un lien symbolique doit être créé entre .git/hooks et les hooks correspondant. Ces liens sont créés automatiquement après exécution de la commande `composer install`
+
+**pre-push**
+
+Ce hook se lance avant la commande `git push`. Le hook lance les tests via la commande `vendor/bin/simple-phpunit`. Le résultat est loguer dans tmp et et le hook bloque le push si les tests échouent.
+Note : l'option `--no-verify` permet d'ignorer le hook
+
+**post-merge**
+
+Après la commande `git pull`, le hook vérifie si la branche correspond à une branche de la liste des branches de développement. Si oui, le script propose de mettre à jour la base de données.
+
+**composer**
+
+Dans le fichier composer.json à la racine, section `post-install-cmd`, les commandes suivantes créent les liens symboliques :
+- `ln -s -f ../../hooks/post-merge .git/hooks/post-merge`
+- `ln -s -f ../../hooks/pre-push .git/hooks/pre-push`
+
+
+
