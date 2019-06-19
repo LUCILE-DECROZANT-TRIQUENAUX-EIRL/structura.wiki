@@ -62,7 +62,7 @@ Symfony utilise un modèle **MVCRF** : Modèle Vue Controller Repository Form
   - *Entity* : modèles
   - *Form* : formulaires
   - *Repository* :  classes utilitaires qui permettent d'enregistrer des méthodes en lien direct avec la base de données
-  - *Ressources* : views
+  - *Resources* : views
 - **web** : ressources à envoyer (images, css, javascript)
 - **tests** : fichiers de test
 
@@ -86,7 +86,7 @@ Afin de respecter le workflow, merci d'utiliser le Kanban de l'onglet projet. Ce
 De manière générale, les noms doivent être les plus clairs possibles (quitte à ce qu'ils soient longs) et en anglais.
 
 - **Fichiers php** (dans src/AppBundle/..) : le nom commence par une majuscule, chaque  nouveau mot commence par une majuscule.
-- **Fichiers twig** (dans src/AppBundle/Ressources) : le nom commence par une minuscule
+- **Fichiers twig** (dans src/AppBundle/Resources) : le nom commence par une minuscule
 - **Variables et méthodes** : le nom commence par une minuscule, chaque nouveau mot commence par une majuscule.
 
 
