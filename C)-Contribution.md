@@ -128,7 +128,10 @@ Les git hooks sont placés dans dans le dossier hooks à la racine du projet. Af
 
 **pre-push**
 
-Ce hook se lance avant la commande `git push`. Le hook lance les tests via la commande `vendor/bin/simple-phpunit`. Le résultat est loguer dans tmp et et le hook bloque le push si les tests échouent.
+Ce hook se lance avant la commande `git push`. 
+- Le hook lance les tests via la commande `vendor/bin/simple-phpunit`. Le résultat est logué dans tmp et le hook bloque le push si les tests échouent.
+- Le hook vérifie également si le code correspond au standard défini dans .phpcs.xml.  Le résultat est logué dans tmp et le hook bloque le push si des erreurs ou warnings sont détectés.
+
 Note : l'option `--no-verify` permet d'ignorer le hook
 
 **post-merge**
@@ -141,5 +144,17 @@ Dans le fichier composer.json à la racine, section `post-install-cmd`, les comm
 - `ln -s -f ../../hooks/post-merge .git/hooks/post-merge`
 - `ln -s -f ../../hooks/pre-push .git/hooks/pre-push`
 
+### PHPCS
 
+Dans le fichier composer.json à la racine, section "require-dev", `"squizlabs/php_codesniffer": "3.*"` permet l'installation de PHPCS via composer.
+Le fichier `.phpcs.xml` contient le standard utilisé pour tester le code.
+
+Actuellement, le standard vérifie les fichiers placés dans `src/AppBundle` .
+Les propriétés vérifiées sont : 
+- la présence de documentation
+- que l'indentation suit un style Allman
+- que l'indentation est exactement de 4 espaces
+- l'absence de code commenté
+- que la complexité cyclomatique est inférieure à 4
+- que les opérateurs sont espacés correctement (un espace avant et après)
 
