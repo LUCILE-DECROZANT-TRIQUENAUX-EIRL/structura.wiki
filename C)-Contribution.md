@@ -158,3 +158,12 @@ Les propriétés vérifiées sont :
 - que la complexité cyclomatique est inférieure à 4
 - que les opérateurs sont espacés correctement (un espace avant et après)
 
+Pour utiliser manuellement phpcs, la commande `vendor/bin/phpcs` peut être utilisé.
+- Il est possible de spécifier un fichier particilier à vérifier : `vendor/bin/phpcs src/AppBundle/AppBundle.php` 
+- différent type de rapport sont disponible, à selectionner via l'option `--report=[type]`. Parmi les possibilités, 
+  - `--report=source` montre les erreurs les plus courantes
+  - `--report=summary` montre le nombre d'erreurs par fichier
+  - `--report=info` propose des statistique sur la manière dont est écrite le code
+
+L'ensemble de la documentation est disponible ici : [PHPCS](https://github.com/squizlabs/PHP_CodeSniffer/wiki)
+
