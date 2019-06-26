@@ -12,10 +12,11 @@ Merci de respecter le [Code de Conduite](https://github.com/LUCILE-DECROZANT-TRI
 
 **Back** 
 
-- Symfony 3.4
-- PHPunit
-- Symfony Bridge
-- Doctrine Migrations 
+- Symfony 3.4.28
+- PHPunit 7.5
+- Symfony PHPUnit-Bridge 4.3.1
+- Doctrine Migrations 2.0.0
+- Doctrine Test Bundle 5.0.3
  
 
 **Front**
@@ -39,9 +40,11 @@ Afin d'obtenir la structure de la base de données et des utilisateurices basiqu
 
 - `composer install` (port MySQL : 3306)    
 
-- `bin/console doctrine:database:create`  
+- `bin/console doctrine:database:create`
 
-- `bin/console doctrine:migration:migrate`  
+- `bin/console doctrine:migration:migrate`
+
+- `bin/console doctrine:fixtures:load --append`  
 
 - `php bin/console server:run` 
 
@@ -64,7 +67,14 @@ Symfony utilise un modèle **MVCRF** : Modèle Vue Controller Repository Form
   - *Repository* :  classes utilitaires qui permettent d'enregistrer des méthodes en lien direct avec la base de données
   - *Resources* : views
 - **web** : ressources à envoyer (images, css, javascript)
-- **tests** : fichiers de test
+- **tests/AppBundle** : fichiers de test
+  - *Functionnal* : Tests fonctionnels. Les données sont issues d'une connection à une BDD de test dédiée.
+    - *Page* : Tests des interractions utilisateur sur les pages de l'application (accès, clic, formulaires, etc...). Un fichier par page et par rôle. (Ex: `MemberListRoleAdminTest.php`)
+    - *Repository* : Tests des repository. Un fichier par repository. (Ex: `UserRepositoryTest.php`)
+  - *Unit* : Tests unitaires. Les données sont mockées et n'utilisent pas de connection à une BDD
+    - *Entity* : Tests unitaires des entités. Un fichier de test par entity. (Ex: `UserTest.php`)
+    - *Service* : Tests unitaires des services. Un fichier par service. (Ex: `RouteServiceTest.php`)
+
 
 ### Workflow 
 Afin de respecter le workflow, merci d'utiliser le Kanban de l'onglet projet. Ce kanban présente différentes colonnes avec les issues et leur état d'avancement :
@@ -115,8 +125,15 @@ Dans les contrôleurs, les routes configurées en mode annotation.
 
 **Tests fonctionnels**
 
-Chaque page crée doit être testée, ainsi que ses 
-interactions avec les autres pages. 
+Chaque page créée doit être testée, ainsi que ses interactions avec les autres pages et ce pour chaque rôle.
+
+De ce fait une architechture a été mise en place selon le modèle suivant :
+
+
+Une base de données de test dédiée est créee à chaque fois que les tests sont exécutés.
+
+https://github.com/dmaicher/doctrine-test-bundle#debugging
+https://github.com/dmaicher/doctrine-test-bundle/blob/master/tests/Functional/FunctionalTest.php
 
 **Tests unitaires**
 
