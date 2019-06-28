@@ -141,15 +141,13 @@ Nous avons choisi dans le cadre de ce projet [Mink couplé à ChromeDriver](http
 
 `composer require dmore/chrome-mink-driver` permet d'installer Mink couplé à ChromeDriver.
 
-Pour lancer ChromeDriver afin de l'utiliser pour un test, il faut soit utiliser la commande :
+Pour lancer ChromeDriver afin de l'utiliser pour un test, il faut utiliser une des ces deux commandes :
  
 `google-chrome-stable --remote-debugging-address=0.0.0.0 --remote-debugging-port=9222
 `
-si vous avez google chrome, sinon si vous chromium la commande à utiliser est
-
 `chromium-browser --remote-debugging-address=0.0.0.0 --remote-debugging-port=9222
 `
-Le serveur devra aussi être lancé en parallèle pour pouvoir effectuer les tests.
+Le serveur devra aussi être lancé en parallèle pour pouvoir effectuer les tests. une fois le serveur lancé, les tests sont exécutés avec `./vendor/bin/simple-phpunit`.
 
 **Tests unitaires**
 
@@ -162,7 +160,7 @@ Les git hooks sont placés dans dans le dossier hooks à la racine du projet. Af
 **pre-push**
 
 Ce hook se lance avant la commande `git push`. 
-- Le hook lance les tests via la commande `vendor/bin/simple-phpunit`. Le résultat est logué dans tmp et le hook bloque le push si les tests échouent.
+- Le hook lance les tests via la commande `./vendor/bin/simple-phpunit`. Le résultat est logué dans tmp et le hook bloque le push si les tests échouent.
 - Le hook vérifie également si le code correspond au standard défini dans .phpcs.xml.  Le résultat est logué dans tmp et le hook bloque le push si des erreurs ou warnings sont détectés.
 
 Note : l'option `--no-verify` permet d'ignorer le hook
