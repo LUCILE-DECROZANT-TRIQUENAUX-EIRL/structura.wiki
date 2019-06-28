@@ -127,13 +127,26 @@ Dans les contrôleurs, les routes configurées en mode annotation.
 
 Chaque page créée doit être testée, ainsi que ses interactions avec les autres pages et ce pour chaque rôle.
 
-De ce fait une architechture a été mise en place selon le modèle suivant :
-
+De ce fait une architecture a été mise en place selon le modèle suivant : 
 
 Une base de données de test dédiée est créee à chaque fois que les tests sont exécutés.
 
 https://github.com/dmaicher/doctrine-test-bundle#debugging
 https://github.com/dmaicher/doctrine-test-bundle/blob/master/tests/Functional/FunctionalTest.php
+
+**Tester l'interface**
+
+Pour tester les scripts Javascript, il est nécessaire de faire appel à un émulateur de navigateur qui fera appel à la logique de Javascript.
+Nous avons choisi dans le cadre de ce projet [Mink couplé à ChromeDriver](http://mink.behat.org/en/latest/drivers/chrome.html). Chrome offre plus de fonctionnalités que les autres drivers, et Mink permet de coupler ce driver avec PHPUnit.
+
+`composer require dmore/chrome-mink-driver` permet d'installer Mink couplé à ChromeDriver.
+
+Pour lancer ChromeDriver afin de l'utiliser pour un test, il faut soit utiliser la commande : 
+`google-chrome-stable --remote-debugging-address=0.0.0.0 --remote-debugging-port=9222
+`
+si vous avez google chrome, sinon si vous chromium la commande à utiliser est
+`chromium-browser --remote-debugging-address=0.0.0.0 --remote-debugging-port=9222
+`
 
 **Tests unitaires**
 
@@ -176,7 +189,7 @@ Les propriétés vérifiées sont :
 - que les opérateurs sont espacés correctement (un espace avant et après)
 
 Pour utiliser manuellement phpcs, la commande `vendor/bin/phpcs` peut être utilisé.
-- Il est possible de spécifier un fichier particilier à vérifier : `vendor/bin/phpcs src/AppBundle/AppBundle.php` 
+- Il est possible de spécifier un fichier particulier à vérifier : `vendor/bin/phpcs src/AppBundle/AppBundle.php` 
 - différent type de rapport sont disponible, à selectionner via l'option `--report=[type]`. Parmi les possibilités, 
   - `--report=source` montre les erreurs les plus courantes
   - `--report=summary` montre le nombre d'erreurs par fichier
