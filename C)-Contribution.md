@@ -141,12 +141,15 @@ Nous avons choisi dans le cadre de ce projet [Mink couplé à ChromeDriver](http
 
 `composer require dmore/chrome-mink-driver` permet d'installer Mink couplé à ChromeDriver.
 
-Pour lancer ChromeDriver afin de l'utiliser pour un test, il faut soit utiliser la commande : 
+Pour lancer ChromeDriver afin de l'utiliser pour un test, il faut soit utiliser la commande :
+ 
 `google-chrome-stable --remote-debugging-address=0.0.0.0 --remote-debugging-port=9222
 `
 si vous avez google chrome, sinon si vous chromium la commande à utiliser est
+
 `chromium-browser --remote-debugging-address=0.0.0.0 --remote-debugging-port=9222
 `
+Le serveur devra aussi être lancé en parallèle pour pouvoir effectuer les tests.
 
 **Tests unitaires**
 
