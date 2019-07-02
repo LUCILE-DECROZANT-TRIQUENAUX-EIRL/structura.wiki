@@ -13,4 +13,4 @@ Les différents rôles y sont détaillés, ainsi que les différentes actions po
 
 ## [C) Contribution](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/huntington-avenir-bdd/wiki/C\)-1.-Contribution-:-D%C3%A9marrer)
 
-À destination des personnes qui souhaitent contribuer au code. 
+À destination des personnes qui souhaitent contribuer au code. L'installation de l'environnement de dev y est détaillé, ainsi que les conventions de codage.
