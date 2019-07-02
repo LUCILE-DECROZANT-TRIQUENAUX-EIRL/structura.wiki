@@ -2,9 +2,10 @@
 
 Ce wiki comporte 3 parties *(cliquez sur un titre pour accéder à la documentation y correspondant)* : 
 
-## [A) Utilisation](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/huntington-avenir-bdd/wiki/A\)-Utilisation)
+## [A) Utilisation](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/huntington-avenir-bdd/wiki/A\)-1.-Utilisation)
 
 À destination des administrateurices et gestionnaires de la base de données qui vont gérer les données des adhérent.es.
+Les différents rôles y sont détaillés, ainsi que les différentes actions possibles associées à chacun de ces rôles.
 
 ## [B) Installation](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/huntington-avenir-bdd/wiki/B\)-Installation)
 
