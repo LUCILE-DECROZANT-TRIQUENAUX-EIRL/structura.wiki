@@ -80,6 +80,24 @@ You are asked to name your branches like so when working:
 
 ## 4- Utils
 ### a- Git hooks
+
+Git hooks are placed in the `hooks` folder at project root. To be available, a symbolic link has to be created between `.git/hooks` and `hooks`. Those links are automatically created during the Composer installation, using the `post-install-cmd` section:
+- `ln -s -f ../../hooks/post-merge .git/hooks/post-merge`
+- `ln -s -f ../../hooks/pre-push .git/hooks/pre-push`
+
+**Pre-push hook:**
+
+This hook is run before the `git push` command:
+- it runs the tests using `./vendor/bin/simple-phpunit`. Result is stored in tmp and the hook prevent pushing if a test fails.
+- it runs PHPCS, checking standards defined in .phpcs.xml. Result is stored in tmp and the hook prevent pushing if a test fails or a warning occurs.
+
+Note : you can run `git push --no-verify` to ignore the hook but only do so when tests are broken because of an external cause.
+
+**Post-merge hook:**
+
+This hook is run after the `git pull` command:
+- it checks the current branch and if it's a development one, it propose to update the local database by running migrations.
+
 ### b- PHPCS
 # III- Code conventions
 # IV- Writing tests
