@@ -24,3 +24,7 @@ Please keep in mind that you have to respect our [Code of conduct](https://githu
 #### Utils
 ##### Git hooks
 ##### PHPCS
+### Code conventions
+### Writing tests
+### Other points we want to talk about
+#### Structura roles' system
