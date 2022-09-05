@@ -7,6 +7,7 @@ You want to contribute to this project? You are welcome! There is a lot of ways 
 - coding new functionalities,
 - reworking existing features to improve performances,
 - implementing new mockups,
+- developing tests (unit or functional),
 - providing us a way to package the app for an easier installation (we are not sys admins and we would be glad to have some help on this particular point).
 
 You can discuss with us under the [GitHub Discussions tab](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/structura/discussions) or open issues under the [GitHub Issues tab](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/structura/issues). We have mainly documented how to contribute by developing but if you have any questions about other ways to contribute, ask us so we will improve this documentation.
