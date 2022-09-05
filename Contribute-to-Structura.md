@@ -29,7 +29,7 @@ We (try to) use GitHub projects to manage Structura development. Each Kanban rep
 
 Please use the issue templates when opening a new one to make it easier for us to resolve it.
 
-The only accepted pull requests are those on the `develop` branch **and** whith which tests run smoothly.
+The only accepted pull requests are those on the `develop` branch **and** with which tests run smoothly.
 
 # II- Installing your local environment
 
