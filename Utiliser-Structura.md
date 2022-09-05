@@ -1,0 +1,1 @@
+Vous avez un compte sur une instance Structura et vous souhaitez apprendre à utiliser ce logiciel ? Vous êtes au bon endroit ! Cette page contient une liste des différentes fonctionnalités de Structura et vous explique pas à pas comment les utiliser.
