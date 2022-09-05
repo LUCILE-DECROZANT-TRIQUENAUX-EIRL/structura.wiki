@@ -3,7 +3,7 @@
 ### [Home](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/structura/wiki)
 
 <details>
-  ### <summary><strong>Comment utiliser Structura ?<strong></summary>
+  <summary>### <strong>Comment utiliser Structura ?<strong></summary>
   
   ### [Utiliser-Structura](Utiliser-Structura)
 </details>
