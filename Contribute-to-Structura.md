@@ -15,16 +15,16 @@ Please keep in mind that you have to respect our [Code of conduct](https://githu
 
 # Table of content
 
-## Development
-### Workflow
-### Installing your local environment
-#### Prerequisite
-#### Locally run your project
-#### Git branches
-#### Utils
-##### Git hooks
-##### PHPCS
-### Code conventions
-### Writing tests
-### Other points we want to talk about
-#### Structura roles' system
+## A- Development
+### I- Workflow
+### II- Installing your local environment
+#### 1- Prerequisite
+#### 2- Locally run your project
+#### 3- Git branches
+#### 4- Utils
+##### a- Git hooks
+##### b- PHPCS
+### III- Code conventions
+### IV- Writing tests
+### V- Other points we want to talk about
+#### 1- Structura roles' system
