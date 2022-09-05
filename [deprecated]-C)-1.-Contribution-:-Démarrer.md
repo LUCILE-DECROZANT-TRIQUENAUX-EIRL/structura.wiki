@@ -81,19 +81,6 @@ Symfony utilise un modèle **MVCRF** : Modèle Vue Controller Repository Form
     - *Entity* : Tests unitaires des entités. Un fichier de test par entity. (Ex: `UserTest.php`)
     - *Service* : Tests unitaires des services. Un fichier par service. (Ex: `RouteServiceTest.php`)
 
-
-### Workflow 
-Afin de respecter le workflow, merci d'utiliser le Kanban de l'onglet projet. Ce kanban présente différentes colonnes avec les issues et leur état d'avancement :
-
-- **À faire** : les issues à résoudre pour la version du logiciel en cours
-- **En cours** : les issues sur lesquelles on est en train de travailler
-- **En attente de validation** : une fois qu'une issue a été développée en local, elle passe dans en attente de validation par une autre personne qui reteste l'issue.
-  - *Si tout est bon* : la personne qui reteste clôt l'issue
-  - *Sinon* :
-  - Si c'est une fonctionnalité listée dans l'issue qui manque, un commentaire sera ajouté sur l'issue et déplacée dans À faire
-  - S'il y a des bugs, pour chacun des bugs, une issue sera ouverte pour chaque bug rencontré et clôture de l'issue qui décrit les fonctionnalités à rajouter.
-- **Terminé** : les fonctionnalités développées / bugs résolus et validés (les issues closes se mettent automatiquement dans cette colonne)
-
 ### Organisation des branches
 
  - `master` : Branche stable. On fusionne dessus : 
