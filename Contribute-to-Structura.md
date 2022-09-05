@@ -69,7 +69,6 @@ Before pushing, you'll need to run Structura tests. if the `phpunit` package is 
 
 We maintain several branches:
 
-
 - `main`: the stable branch, nothing is directly pushed on it
 - `develop`: the main development branch, containing the milestone code until it is done
 - `l10n_develop`: used when we maintained a translation of Structura with Crowdin
@@ -99,6 +98,23 @@ This hook is run after the `git pull` command:
 - it checks the current branch and if it's a development one, it propose to update the local database by running migrations.
 
 ### b- PHPCS
+
+[PHPCS documentation](https://github.com/squizlabs/PHP_CodeSniffer/wiki)
+
+Currently, PHPCS reads files under `src` and checks:
+- if there is documentation
+- the indentation is Allman style
+- the indentation is 4 spaces
+- if there isn't any commented code left by error
+- the cyclomatic complexity is less than 4
+- the operator are surrounded by spaces
+
+You can manually run PHPCS with `vendor/bin/phpcs`.
+Use the `--report=[type]` option to change its report type, e.G.:
+- `--report=source` shows ordinary errors
+- `--report=summary` counts errors by file
+- `--report=info` gives stats
+
 # III- Code conventions
 # IV- Writing tests
 # V- Other points we want to talk about
