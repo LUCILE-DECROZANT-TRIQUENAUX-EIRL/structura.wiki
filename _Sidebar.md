@@ -1,6 +1,6 @@
-## [Accueil](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/structura/wiki)
+### [Accueil](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/structura/wiki)
 
-## [Home](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/structura/wiki)
+### [Home](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/structura/wiki)
 
 <details>
   ### <summary><strong>Comment utiliser Structura ?<strong></summary>
