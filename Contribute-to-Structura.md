@@ -56,14 +56,13 @@ To get the database structure and some data, please follow those steps:
 
 - `./server_start_aaasso.sh --env=dev`: it starts the local server
 
-:bulb: Toutes les options du démarrage du serveur sont accessibles via `./server_start_aaasso.sh --help`
-
 :bulb: All of the server starting script options are available by doing `./server_start_aaasso.sh --help`
 
-Pour utiliser l'application, se connecter avec le compte `admin` avec le mot de passe `a` (tous les comptes affichés dans la liste ont le même mot de passe).
+You will then need to open http://127.0.0.1:8000 in your favorite web browser. 
 
-Si le paquet `phpunit` n'est pas installé à l'échelle du système, les tests doivent être lancés avec `./vendor/bin/simple-phpunit`
+To connect to the app, a dummy account is available, its username is `admin` and its password is `a`.
 
+Before pushing, you'll need to run Structura tests. if the `phpunit` package is not installed on your system, you'll need to do `./vendor/bin/simple-phpunit`.
 
 ## 3- Git branches
 ## 4- Utils
