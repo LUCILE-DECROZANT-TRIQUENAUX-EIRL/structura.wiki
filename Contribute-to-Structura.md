@@ -32,7 +32,17 @@ We (try to) use GitHub projects to manage Structura development. Each Kanban rep
 Please use the issue templates when opening a new one to make it easier for us to resolve it.
 
 ### II- Installing your local environment
+
 #### 1- Prerequisite
+
+- PHP (at least 8.1)
+  - Extension xml
+  - Extension curl
+- Composer
+- MySQL (with an existing user)
+- Git
+- [Symfony client](https://symfony.com/download)
+
 #### 2- Locally run your project
 #### 3- Git branches
 #### 4- Utils
@@ -41,4 +51,27 @@ Please use the issue templates when opening a new one to make it easier for us t
 ### III- Code conventions
 ### IV- Writing tests
 ### V- Other points we want to talk about
-#### 1- Structura roles' system
+#### 1- Libraries
+
+We use the following libraries:
+
+**Backend: ** 
+
+- Symfony
+- PHPunit
+- Mink
+- Google Chrome or Chromium
+- Symfony PHPUnit-Bridge
+- Doctrine Migrations
+- Doctrine Test Bundle
+- DOMPdf
+ 
+
+**Frontend**
+
+- Bootstrap 4
+- jQuery
+- DataTables
+- Select2
+
+#### 2- Structura roles' system
