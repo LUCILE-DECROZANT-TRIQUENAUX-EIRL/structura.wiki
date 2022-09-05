@@ -118,6 +118,35 @@ Use the `--report=[type]` option to change its report type, e.G.:
 - `--report=info` gives stats
 
 # III- Code conventions
+
+We code in English. The only French data we accept is the one put in fixtures.
+
+## Naming conventions
+
+- **function names**: name starts lowercase, each new word is capitalized. Note: we prefer long and clear names than short imprecise ones (e.g. `isCurrentlyDonatingLotsOfMoney()` is preferred over `isRich()` or `bRich()`)
+- **filenames**:
+  - **PHP files**: name starts with a cap, each new word starts is capitalized
+  - **twig files**: name is fully lowercased
+
+## Indent
+
+We use the Allman style:
+
+```php
+function()
+{
+}
+```
+
+## Comments
+
+They start with a capital letter.
+
+## Misc
+
+- **routes**: they are configured by annotations
+- **annotations**: we use comments by we may switch to new PHP annotations
+
 # IV- Writing tests
 # V- Other points we want to talk about
 ## 1- Libraries
