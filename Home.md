@@ -10,6 +10,6 @@ Cette documentation n'est disponible qu'en français pour l'instant. N'hésitez 
 
 # Structura development documentation:
 
-You can find the whole development documentation of Structura in this wiki. They are listed under the *How to develop Structura?* category.
+You can find the whole development documentation of Structura in this wiki. Its pages are listed under the *How to develop Structura?* category.
 
 This documentation is currently only available in English. Please contact us if you can provide us an access to a multilingual wiki where we could translate the pages.
