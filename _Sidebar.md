@@ -5,13 +5,13 @@
 <details>
   <summary><strong>Comment utiliser Structura ?<strong></summary>
   
-  #### [Utiliser-Structura](Utiliser-Structura)
+  **[Utiliser-Structura](Utiliser-Structura)**
 </details>
 
 <details>
   <summary><strong>How to develop Structura?<strong></summary>
   
-  [General rules](Practices-and-formatting)
+  **[General rules](Practices-and-formatting)**
 </details>
 
 
