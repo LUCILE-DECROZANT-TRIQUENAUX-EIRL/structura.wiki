@@ -39,11 +39,35 @@ Please use the issue templates when opening a new one to make it easier for us t
   - Extension xml
   - Extension curl
 - Composer
-- MySQL (with an existing user)
+- MySQL or MariaDB (with an existing user)
 - Git
 - [Symfony client](https://symfony.com/download)
 
 #### 2- Locally run your project
+
+To get the database structure and some data, please follow those steps:
+
+- go to the project root, then execute those commands
+
+- `composer install` (if asked and you don't know it, default MySQL / MariaDB port is 3306): it installs backend libraries and setup the project
+
+- `bin/console doctrine:database:create`: it creates the database schema
+
+- `bin/console doctrine:migration:migrate`: it run all database updates 
+
+- `bin/console doctrine:fixtures:load --append`: it generates dummy data
+
+- `./server_start_aaasso.sh --env=dev`: it starts the local server
+
+:bulb: Toutes les options du démarrage du serveur sont accessibles via `./server_start_aaasso.sh --help`
+
+:bulb: All of the server starting script options are available by doing `./server_start_aaasso.sh --help`
+
+Pour utiliser l'application, se connecter avec le compte `admin` avec le mot de passe `a` (tous les comptes affichés dans la liste ont le même mot de passe).
+
+Si le paquet `phpunit` n'est pas installé à l'échelle du système, les tests doivent être lancés avec `./vendor/bin/simple-phpunit`
+
+
 #### 3- Git branches
 #### 4- Utils
 ##### a- Git hooks
@@ -55,7 +79,7 @@ Please use the issue templates when opening a new one to make it easier for us t
 
 We use the following libraries:
 
-**Backend: ** 
+**Backend:** 
 
 - Symfony
 - PHPunit
