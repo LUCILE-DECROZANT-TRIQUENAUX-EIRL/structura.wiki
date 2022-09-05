@@ -11,58 +11,6 @@ Merci de respecter le [Code de Conduite](https://github.com/LUCILE-DECROZANT-TRI
 ## Organisation et gestion du projet
 
 
-### Organisation des fichiers
-
-Symfony utilise un modèle **MVCRF** : Modèle Vue Controller Repository Form
-
-- **src/AppBundle**
-  - *Controller* : contrôleurs
-  - *Entity* : modèles
-  - *Form* : formulaires
-  - *Repository* :  classes utilitaires qui permettent d'enregistrer des méthodes en lien direct avec la base de données
-  - *Resources* : views
-- **web** : ressources à envoyer (images, css, javascript)
-- **tests/AppBundle** : fichiers de test
-  - *Functionnal* : Tests fonctionnels. Les données sont issues d'une connection à une BDD de test dédiée.
-    - *Page* : Tests des interractions utilisateur sur les pages de l'application (accès, clic, formulaires, etc...). Un fichier par page et par rôle. (Ex: `MemberListRoleAdminTest.php`)
-    - *Repository* : Tests des repository. Un fichier par repository. (Ex: `UserRepositoryTest.php`)
-  - *Unit* : Tests unitaires. Les données sont mockées et n'utilisent pas de connection à une BDD
-    - *Entity* : Tests unitaires des entités. Un fichier de test par entity. (Ex: `UserTest.php`)
-    - *Service* : Tests unitaires des services. Un fichier par service. (Ex: `RouteServiceTest.php`)
-
-### Organisation des branches
-
- - `master` : Branche stable. On fusionne dessus : 
-   - `test` quand une release stable est sortie
-   - les branches hot fix une fois qu'elles ont été testées et approuvées
- - `develop` : Branche non stable. Le code est poussé dessus.
- - `test` : Branche non stable. On fusionne dessus : 
-   - `develop` quand on veux la tester avec travis ou quand un sprint est terminé
-   - les branches hot fix qu'on utilise pour corriger les bugs urgents
-   - les pull-requests des contributeurices qui ne sont pas membres du projet
-
-### Git Hooks
-
-Les git hooks sont placés dans dans le dossier hooks à la racine du projet. Afin qu'ils soient utilisées un lien symbolique doit être créé entre .git/hooks et les hooks correspondant. Ces liens sont créés automatiquement après exécution de la commande `composer install`
-
-**pre-push**
-
-Ce hook se lance avant la commande `git push`. 
-- Le hook lance les tests via la commande `./vendor/bin/simple-phpunit`. Le résultat est logué dans tmp et le hook bloque le push si les tests échouent.
-- Le hook vérifie également si le code correspond au standard défini dans .phpcs.xml.  Le résultat est logué dans tmp et le hook bloque le push si des erreurs ou warnings sont détectés.
-
-Note : l'option `--no-verify` permet d'ignorer le hook
-
-**post-merge**
-
-Après la commande `git pull`, le hook vérifie si la branche correspond à une branche de la liste des branches de développement. Si oui, le script propose de mettre à jour la base de données.
-
-**composer**
-
-Dans le fichier composer.json à la racine, section `post-install-cmd`, les commandes suivantes créent les liens symboliques :
-- `ln -s -f ../../hooks/post-merge .git/hooks/post-merge`
-- `ln -s -f ../../hooks/pre-push .git/hooks/pre-push`
-
 ### PHPCS
 
 Dans le fichier composer.json à la racine, section "require-dev", `"squizlabs/php_codesniffer": "3.*"` permet l'installation de PHPCS via composer.
