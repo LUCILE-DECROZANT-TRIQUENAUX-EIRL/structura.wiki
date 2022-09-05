@@ -8,57 +8,6 @@ Merci de respecter le [Code de Conduite](https://github.com/LUCILE-DECROZANT-TRI
 
 ## Prérequis
 
-### Librairies utilisées
-
-**Back** 
-
-- Symfony 4.3.2
-- PHPunit 7.5
-- Mink 1.7.1 (lastest)
-- Google Chrome ou Chromium
-- Symfony PHPUnit-Bridge 4.3.1
-- Doctrine Migrations 2.0.0
-- Doctrine Test Bundle 5.0.3
- 
-
-**Front**
-
-- Bootstrap 4
-- jQuery
-- DataTables
-
-### À installer
-
-- PHP en version 7.2 au minimum
-  - Extension xml
-  - Extension curl
-- Composer (gestionnaire de dépendance)
-- MySQL (avec un user créé)
-- Git
-- Symfony client (https://symfony.com/download)
-
-## Lancer le projet
-
-Afin d'obtenir la structure de la base de données et des utilisateurices basiques :
-
-- Se placer à la racine du projet puis exécuter les commandes suivantes
-
-- `composer install` (port MySQL : 3306)    
-
-- `bin/console doctrine:database:create`
-
-- `bin/console doctrine:migration:migrate`
-
-- `bin/console doctrine:fixtures:load --append`  
-
-- `./server_start_aaasso.sh --env=dev` 
-
-:bulb: Toutes les options du démarrage du serveur sont accessibles via `./server_start_aaasso.sh --help`
-
-Pour utiliser l'application, se connecter avec le compte `admin` avec le mot de passe `a` (tous les comptes affichés dans la liste ont le même mot de passe).
-
-Si le paquet `phpunit` n'est pas installé à l'échelle du système, les tests doivent être lancés avec `./vendor/bin/simple-phpunit`
-
 ## Organisation et gestion du projet
 
 
