@@ -18,8 +18,8 @@ Please keep in mind that you have to respect our [Code of conduct](https://githu
 ## A- Development
 ### I- Workflow
 ### II- Installing your local environment
-    #### 1- Prerequisite
-    #### 2- Locally run your project
+  #### 1- Prerequisite
+  #### 2- Locally run your project
     #### 3- Git branches
     #### 4- Utils
 ##### a- Git hooks
