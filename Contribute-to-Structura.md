@@ -13,10 +13,7 @@ You can discuss with us under the [GitHub Discussions tab](https://github.com/LU
 
 Please keep in mind that you have to respect our [Code of conduct](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/huntington-avenir-bdd/blob/master/CODE_OF_CONDUCT.md) when contributing (whether it's developing or discussing with us).
 
-# Table of content
-
-## A- Development
-### I- Workflow
+# I- Workflow
 
 We (try to) use GitHub projects to manage Structura development. Each Kanban represents a big milestone and contains issues sorted by progression:
 
@@ -31,9 +28,9 @@ We (try to) use GitHub projects to manage Structura development. Each Kanban rep
 
 Please use the issue templates when opening a new one to make it easier for us to resolve it.
 
-### II- Installing your local environment
+# II- Installing your local environment
 
-#### 1- Prerequisite
+## 1- Prerequisite
 
 - PHP (at least 8.1)
   - Extension xml
@@ -43,7 +40,7 @@ Please use the issue templates when opening a new one to make it easier for us t
 - Git
 - [Symfony client](https://symfony.com/download)
 
-#### 2- Locally run your project
+## 2- Locally run your project
 
 To get the database structure and some data, please follow those steps:
 
@@ -68,14 +65,14 @@ Pour utiliser l'application, se connecter avec le compte `admin` avec le mot de 
 Si le paquet `phpunit` n'est pas installé à l'échelle du système, les tests doivent être lancés avec `./vendor/bin/simple-phpunit`
 
 
-#### 3- Git branches
-#### 4- Utils
-##### a- Git hooks
-##### b- PHPCS
-### III- Code conventions
-### IV- Writing tests
-### V- Other points we want to talk about
-#### 1- Libraries
+## 3- Git branches
+## 4- Utils
+### a- Git hooks
+### b- PHPCS
+# III- Code conventions
+# IV- Writing tests
+# V- Other points we want to talk about
+## 1- Libraries
 
 We use the following libraries:
 
@@ -98,4 +95,4 @@ We use the following libraries:
 - DataTables
 - Select2
 
-#### 2- Structura roles' system
+## 2- Structura roles' system
