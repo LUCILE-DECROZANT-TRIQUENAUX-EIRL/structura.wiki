@@ -11,7 +11,7 @@
 <details>
   <summary><strong>How to develop Structura?<strong></summary>
   
-  **[Table of content](Contribute-to-Structura)**
+  **[Guide to contribution](Contribute-to-Structura)**
 </details>
 
 
