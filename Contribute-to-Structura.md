@@ -63,9 +63,21 @@ You will then need to open http://127.0.0.1:8000 in your favorite web browser.
 
 To connect to the app, a dummy account is available, its username is `admin` and its password is `a`.
 
-Before pushing, you'll need to run Structura tests. if the `phpunit` package is not installed on your system, you'll need to do `./vendor/bin/simple-phpunit`.
+Before pushing, you'll need to run Structura tests. if the `phpunit` package is not installed on your system, you will have to do `./vendor/bin/simple-phpunit`.
 
 ## 3- Git branches
+
+We maintain several branches:
+
+
+- `main`: the stable branch, nothing is directly pushed on it
+- `develop`: the main development branch, containing the milestone code until it is done
+- `l10n_develop`: used when we maintained a translation of Structura with Crowdin
+
+You are asked to name your branches like so when working:
+- `develop-[issue-identifier]`, e.G. `develop-43`: a branch to develop a specific issue, it will be merged on `develop` until the whole milestone is done
+- `hotfix-[issue-identifier]`, e.G. `hotfix-14`: a branch to develop a hotfix, it will be merged on `main` as soon as the bug is fixed and the code is tested
+
 ## 4- Utils
 ### a- Git hooks
 ### b- PHPCS
