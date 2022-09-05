@@ -5,7 +5,7 @@
 <details>
   <summary><strong>Comment utiliser Structura ?<strong></summary>
   
-  **[Utiliser-Structura](Utiliser-Structura)**
+  **[Utiliser Structura](Utiliser-Structura)**
 </details>
 
 <details>
