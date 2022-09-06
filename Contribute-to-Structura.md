@@ -149,7 +149,7 @@ They start with a capital letter.
 
 # IV- Writing tests
 
-A [deprecated page in French](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/structura/wiki/%5Bdeprecated%5D-C)-4.-Contribution-:-%C3%89crire-et-faire-passer-des-tests) is available for now, we will try to update it as soon as possible (Symfony crawler has been updated since the last time we wrote documentation, we need to learn it before giving instruction about testing).
+A [deprecated page in French](https://github.com/LUCILE-DECROZANT-TRIQUENAUX-EIRL/structura/wiki/%5Bdeprecated%5D-Contribution-:-%C3%89crire-et-faire-passer-des-tests) is available for now, we will try to update it as soon as possible (Symfony crawler has been updated since the last time we wrote documentation, we need to learn it before giving instruction about testing).
 
 # V- Other points we want to talk about
 ## 1- Libraries
