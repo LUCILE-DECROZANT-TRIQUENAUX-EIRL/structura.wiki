@@ -1,4 +1,0 @@
-| ID | Rôle |
-|:----:|:---------:|
-| 1  | Administrateurice de la base de données | 
-
