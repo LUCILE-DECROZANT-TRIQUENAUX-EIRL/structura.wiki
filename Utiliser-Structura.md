@@ -1,5 +1,21 @@
 Vous avez un compte sur une instance Structura et vous souhaitez apprendre à utiliser ce logiciel ? Vous êtes au bon endroit ! Cette page contient une liste des différentes fonctionnalités de Structura et vous explique pas à pas comment les utiliser.
 
+# Configurer votre installation Structura
+
+![Page d'administration de Structura](https://user-images.githubusercontent.com/23707217/188623508-4fe578c7-d73a-4c99-a8b3-19306d5b42f0.png)
+
+Une fois Structura installée, vous allez devoir la personnaliser en fonction des données de votre association. Allez sur la page d'administration (en haut à droite dans le menu) pour afficher la page de gestion des paramètres. Au survol de la souris, les tuiles se retournent et permettent de cliquer sur les boutons correspondants au différentes catégories
+
+## Informations de l'association
+
+![Boutons de la catégorie Informations de l'association](https://user-images.githubusercontent.com/23707217/188623948-63d50498-5b92-4a03-afcd-b9832e607f1f.png)
+
+- **Modifier le nom** : permet d'enregistrer le nom de votre association, il est notamment utilisé pour la génération de documents PDF,
+- **Téléverser le logo** : permet d'importer le logo de votre association, il est notamment utilisé pour la génération de documents PDF,
+- **Téléverser la signature du trésorier** : permet d'importer la signature du trésorier, nécessaire à la génération des reçus fiscaux.
+
+
+
 # Page d'accueil
 
 ![La page d'accueil de Structura avec des données d'exemple](https://user-images.githubusercontent.com/23707217/188620632-ff16b278-dd6c-49a2-a489-4780930f4822.png)
