@@ -10,11 +10,16 @@ Une fois Structura installée, vous allez devoir la personnaliser en fonction de
 
 ![Boutons de la catégorie Informations de l'association](https://user-images.githubusercontent.com/23707217/188623948-63d50498-5b92-4a03-afcd-b9832e607f1f.png)
 
-- **Modifier le nom** : permet d'enregistrer le nom de votre association, il est notamment utilisé pour la génération de documents PDF,
-- **Téléverser le logo** : permet d'importer le logo de votre association, il est notamment utilisé pour la génération de documents PDF,
-- **Téléverser la signature du trésorier** : permet d'importer la signature du trésorier, nécessaire à la génération des reçus fiscaux.
+- **Modifier le nom** : vous permet d'enregistrer le nom de votre association, il est notamment utilisé pour la génération de documents PDF,
+- **Téléverser le logo** : vous permet d'importer le logo de votre association, il est notamment utilisé pour la génération de documents PDF,
+- **Téléverser la signature du trésorier** : vous permet d'importer la signature du trésorier, nécessaire à la génération des reçus fiscaux.
 
+## Gestion des utilisateurices
 
+![Boutons de la catégorie Gestion des utilisateurices](https://user-images.githubusercontent.com/23707217/188628746-a6b79fc7-0489-4c0a-97e0-0e5c08343fb4.png)
+
+- **Liste des comptes** : vous permet de consulter la liste des comptes autorisés à se connecter à Structura,
+- **Enregistrer un nouveau compte** : vous permet de créer un nouveau compte, pour par exemple donner l'accès à la génération des reçus fiscaux à un-e autre bénévole de votre association.
 
 # Page d'accueil
 
