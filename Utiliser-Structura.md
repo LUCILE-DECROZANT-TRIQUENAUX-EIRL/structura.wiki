@@ -21,6 +21,15 @@ Une fois Structura installée, vous allez devoir la personnaliser en fonction de
 - **Liste des comptes** : vous permet de consulter la liste des comptes autorisés à se connecter à Structura,
 - **Enregistrer un nouveau compte** : vous permet de créer un nouveau compte, pour par exemple donner l'accès à la génération des reçus fiscaux à un-e autre bénévole de votre association.
 
+## Gestion des banques
+
+![Boutons de la catégorie Gestion des banques](https://user-images.githubusercontent.com/23707217/188659434-8d428e4f-ff7b-48bc-bd1d-dc218a4e9cb2.png)
+
+Pour l'instant, Structura ne contient pas de liste prédéfinie de banques (cette information sert à noter la provenance des chèques), il faut donc que vous enregistriez de votre côté la liste des banques depuis lesquelles vous recevez des paiements.
+
+- **Liste des banques** : vous permet de consulter la liste des banques enregistrées,
+- **Enregistrer une nouvelle banque** : vous permet d'enregistrer une nouvelle banque, qui apparaîtra dans les listes déroulantes de Structura.
+
 # Page d'accueil
 
 ![La page d'accueil de Structura avec des données d'exemple](https://user-images.githubusercontent.com/23707217/188620632-ff16b278-dd6c-49a2-a489-4780930f4822.png)
