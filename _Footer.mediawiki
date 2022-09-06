@@ -1,4 +1,4 @@
-{{Div col|rules=yes}}
+{{div col|rules=yes}}
 point 1
 point 2
-{{Div col end}}
+{{div col end}}
