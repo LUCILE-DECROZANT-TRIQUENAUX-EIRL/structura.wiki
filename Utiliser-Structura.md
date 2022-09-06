@@ -21,6 +21,14 @@ Une fois Structura installée, vous allez devoir la personnaliser en fonction de
 - **Liste des comptes** : vous permet de consulter la liste des comptes autorisés à se connecter à Structura,
 - **Enregistrer un nouveau compte** : vous permet de créer un nouveau compte, pour par exemple donner l'accès à la génération des reçus fiscaux à un-e autre bénévole de votre association.
 
+Structura met à disposition plusieurs rôles différent lors de la création de compte : 
+
+![Liste des différents rôles disponibles](https://user-images.githubusercontent.com/23707217/188661369-47a94a1d-c798-400d-be0a-705a385d2b18.png)
+
+Chaque rôle est décrit dans le formulaire de création de compte.
+
+**Note :** les données sensibles sont une catégorie particulière de données personnelles [comme le précise la CNIL](https://www.cnil.fr/fr/definition/donnee-sensible). Elles regroupent notamment les données à caractère médical, utiles si votre association est par exemple un groupe de soutien de personnes malades. Certains champs de formulaire sont dédiés à l'enregistrement de ces données et ne sont lisibles que par les rôles dont le nom contient "données sensibles".
+
 ## Gestion des banques
 
 ![Boutons de la catégorie Gestion des banques](https://user-images.githubusercontent.com/23707217/188659434-8d428e4f-ff7b-48bc-bd1d-dc218a4e9cb2.png)
