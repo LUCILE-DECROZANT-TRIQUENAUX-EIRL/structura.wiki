@@ -145,7 +145,7 @@ They start with a capital letter.
 ## Misc
 
 - **routes**: they are configured by annotations
-- **annotations**: we use comments but we may switch to new PHP annotations
+- **ORM annotations**: we use comments but we may switch to new PHP annotations
 
 # IV- Writing tests
 
