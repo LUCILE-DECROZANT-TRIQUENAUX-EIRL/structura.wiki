@@ -123,7 +123,7 @@ We code in English. The only French data we accept is the one put in fixtures.
 
 ## Naming conventions
 
-- **function names**: name starts lowercase, each new word is capitalized. Note: we prefer long and clear names than short imprecise ones (e.g. `isCurrentlyDonatingLotsOfMoney()` is preferred over `isRich()` or `bRich()`)
+- **function names**: name starts lowercase, each new word is capitalized (camel case). Note: we prefer long and clear names than short imprecise ones (e.g. `isCurrentlyDonatingLotsOfMoney()` is preferred over `isRich()` or `bRich()`)
 - **filenames**:
   - **PHP files**: name starts with a cap, each new word starts is capitalized
   - **twig files**: name is fully lowercased
