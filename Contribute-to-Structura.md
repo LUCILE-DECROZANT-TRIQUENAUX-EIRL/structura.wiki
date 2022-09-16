@@ -36,8 +36,14 @@ The only accepted pull requests are those on the `develop` branch **and** with w
 ## 1- Prerequisite
 
 - PHP (at least 8.1)
-  - Extension xml
-  - Extension curl
+- PHP extensions:
+  - xml
+  - curl
+  - mysql
+  - mbstring
+  - intl
+  - gd
+
 - Composer
 - MySQL or MariaDB (with an existing user)
 - Git
